@@ -1,0 +1,12 @@
+# Site settings
+title: Lämpimänä päivänä 4cm
+email: lampimanapaivana4cm@gmail.com
+description: >
+  Lämpimänä päivänä 4cm uutiskirje tarjoaa paikallisen (Helsinki) säätiedotuksen
+  suoraan sähköpostiisi tai RSS syötteeseesi.
+baseurl: "/"
+url: "https://lampimanapaivana4cm.github.io"
+
+# Build settings
+markdown: kramdown
+permalink: /:year/:title:output_ext
